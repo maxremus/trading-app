@@ -1,0 +1,123 @@
+2025-12-15T10:54:52.322+02:00  INFO 22268 --- [invoice-service] [main] o.e.i.InvoiceServiceApplicationTests     : Starting InvoiceServiceApplicationTests using Java 17.0.10 with PID 22268 (started by pc in C:\Users\pc\Downloads\trading-app-main(2)\trading-app-main\invoice-service)
+2025-12-15T10:54:52.403+02:00  INFO 22268 --- [invoice-service] [main] o.e.i.InvoiceServiceApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2025-12-15T10:54:54.867+02:00  INFO 22268 --- [invoice-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-15T10:54:54.967+02:00  INFO 22268 --- [invoice-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 79 ms. Found 1 JPA repository interface.
+2025-12-15T10:54:57.223+02:00  INFO 22268 --- [invoice-service] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-15T10:54:58.834+02:00  INFO 22268 --- [invoice-service] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
+2025-12-15T10:54:59.132+02:00  INFO 22268 --- [invoice-service] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-15T10:55:00.602+02:00  INFO 22268 --- [invoice-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-15T10:55:01.010+02:00  INFO 22268 --- [invoice-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-15T10:55:02.404+02:00  INFO 22268 --- [invoice-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:invoicetestdb user=SA
+2025-12-15T10:55:02.407+02:00  INFO 22268 --- [invoice-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-15T10:55:02.771+02:00  WARN 22268 --- [invoice-service] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-15T10:55:02.927+02:00  INFO 22268 --- [invoice-service] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-15T10:55:07.345+02:00  INFO 22268 --- [invoice-service] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-15T10:55:07.613+02:00  INFO 22268 --- [invoice-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-15T10:55:10.712+02:00  WARN 22268 --- [invoice-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-15T10:55:11.833+02:00  INFO 22268 --- [invoice-service] [main] o.e.i.InvoiceServiceApplicationTests     : Started InvoiceServiceApplicationTests in 20.305 seconds (process running for 25.67)
+2025-12-15T10:55:11.904+02:00  INFO 22268 --- [invoice-service] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.example.invoiceservice.InvoiceServiceIntegrationTest]: InvoiceServiceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-12-15T10:55:11.907+02:00  INFO 22268 --- [invoice-service] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.example.invoiceservice.InvoiceServiceApplication for test class org.example.invoiceservice.InvoiceServiceIntegrationTest
+2025-12-15T10:55:12.569+02:00  INFO 22268 --- [invoice-service] [main] o.e.i.service.InvoiceService             : Creating new invoice for customer 'New Customer'
+2025-12-15T10:55:12.688+02:00  INFO 22268 --- [invoice-service] [main] o.e.i.service.InvoiceService             : Fetching all invoices
+2025-12-15T10:55:12.704+02:00  INFO 22268 --- [invoice-service] [main] o.e.i.service.InvoiceService             : Deleting invoice with ID b891309a-d342-40dd-a2dd-e365fc864339
+2025-12-15T10:55:13.761+02:00  INFO 22268 --- [invoice-service] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.example.invoiceservice.web.InvoiceControllerTest]: InvoiceControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-12-15T10:55:13.863+02:00  INFO 22268 --- [invoice-service] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.example.invoiceservice.InvoiceServiceApplication for test class org.example.invoiceservice.web.InvoiceControllerTest
+2025-12-15T10:55:13.867+02:00  INFO 22268 --- [invoice-service] [main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+2025-12-15T10:55:13.894+02:00  INFO 22268 --- [invoice-service] [main] o.e.i.web.InvoiceControllerTest          : Starting InvoiceControllerTest using Java 17.0.10 with PID 22268 (started by pc in C:\Users\pc\Downloads\trading-app-main(2)\trading-app-main\invoice-service)
+2025-12-15T10:55:13.894+02:00  INFO 22268 --- [invoice-service] [main] o.e.i.web.InvoiceControllerTest          : No active profile set, falling back to 1 default profile: "default"
+2025-12-15T10:55:14.663+02:00  INFO 22268 --- [invoice-service] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-15T10:55:14.663+02:00  INFO 22268 --- [invoice-service] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-15T10:55:14.664+02:00  INFO 22268 --- [invoice-service] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-15T10:55:14.686+02:00  INFO 22268 --- [invoice-service] [main] o.e.i.web.InvoiceControllerTest          : Started InvoiceControllerTest in 0.819 seconds (process running for 28.525)
+2025-12-15T10:55:15.156+02:00  INFO 22268 --- [invoice-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-15T10:55:15.178+02:00  INFO 22268 --- [invoice-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-15T10:55:15.180+02:00  INFO 22268 --- [invoice-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-15T11:00:55.023+02:00  INFO 25904 --- [invoice-service] [main] o.e.i.InvoiceServiceApplicationTests     : Starting InvoiceServiceApplicationTests using Java 17.0.10 with PID 25904 (started by pc in C:\Users\pc\Downloads\trading-app-main(2)\trading-app-main\invoice-service)
+2025-12-15T11:00:55.029+02:00  INFO 25904 --- [invoice-service] [main] o.e.i.InvoiceServiceApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2025-12-15T11:00:57.416+02:00  INFO 25904 --- [invoice-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-15T11:00:57.544+02:00  INFO 25904 --- [invoice-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 93 ms. Found 1 JPA repository interface.
+2025-12-15T11:00:58.111+02:00  INFO 17724 --- [invoice-service] [main] o.e.i.InvoiceServiceApplicationTests     : Starting InvoiceServiceApplicationTests using Java 17.0.10 with PID 17724 (started by pc in C:\Users\pc\Downloads\trading-app-main(2)\trading-app-main\invoice-service)
+2025-12-15T11:00:58.114+02:00  INFO 17724 --- [invoice-service] [main] o.e.i.InvoiceServiceApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2025-12-15T11:00:59.405+02:00  INFO 25904 --- [invoice-service] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-15T11:00:59.837+02:00  INFO 25904 --- [invoice-service] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
+2025-12-15T11:00:59.935+02:00  INFO 25904 --- [invoice-service] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-15T11:01:00.353+02:00  INFO 25904 --- [invoice-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-15T11:01:00.382+02:00  INFO 17724 --- [invoice-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-15T11:01:00.474+02:00  INFO 25904 --- [invoice-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-15T11:01:00.605+02:00  INFO 17724 --- [invoice-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 179 ms. Found 1 JPA repository interface.
+2025-12-15T11:01:01.032+02:00  INFO 25904 --- [invoice-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:invoicetestdb user=SA
+2025-12-15T11:01:01.037+02:00  INFO 25904 --- [invoice-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-15T11:01:01.078+02:00  WARN 25904 --- [invoice-service] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-15T11:01:01.118+02:00  INFO 25904 --- [invoice-service] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-15T11:01:01.905+02:00  INFO 17724 --- [invoice-service] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-15T11:01:02.038+02:00  INFO 17724 --- [invoice-service] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
+2025-12-15T11:01:02.099+02:00  INFO 17724 --- [invoice-service] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-15T11:01:02.369+02:00  INFO 17724 --- [invoice-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-15T11:01:02.423+02:00  INFO 17724 --- [invoice-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-15T11:01:02.769+02:00  INFO 17724 --- [invoice-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:invoicetestdb user=SA
+2025-12-15T11:01:02.771+02:00  INFO 17724 --- [invoice-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-15T11:01:02.810+02:00  WARN 17724 --- [invoice-service] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-15T11:01:02.845+02:00  INFO 17724 --- [invoice-service] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-15T11:01:03.033+02:00  INFO 25904 --- [invoice-service] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-15T11:01:03.201+02:00  INFO 25904 --- [invoice-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-15T11:01:04.141+02:00  WARN 25904 --- [invoice-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-15T11:01:05.182+02:00  INFO 25904 --- [invoice-service] [main] o.e.i.InvoiceServiceApplicationTests     : Started InvoiceServiceApplicationTests in 10.978 seconds (process running for 15.517)
+2025-12-15T11:01:05.298+02:00  INFO 25904 --- [invoice-service] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.example.invoiceservice.InvoiceServiceIntegrationTest]: InvoiceServiceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-12-15T11:01:05.306+02:00  INFO 25904 --- [invoice-service] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.example.invoiceservice.InvoiceServiceApplication for test class org.example.invoiceservice.InvoiceServiceIntegrationTest
+2025-12-15T11:01:05.531+02:00  INFO 17724 --- [invoice-service] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-15T11:01:05.650+02:00  INFO 17724 --- [invoice-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-15T11:01:05.687+02:00  INFO 25904 --- [invoice-service] [main] o.e.i.service.InvoiceService             : Creating new invoice for customer 'New Customer'
+2025-12-15T11:01:06.252+02:00  INFO 25904 --- [invoice-service] [main] o.e.i.service.InvoiceService             : Fetching all invoices
+2025-12-15T11:01:06.277+02:00  INFO 25904 --- [invoice-service] [main] o.e.i.service.InvoiceService             : Deleting invoice with ID 8a294a42-bf0a-4eff-bef4-a637d8bf7e28
+2025-12-15T11:01:07.940+02:00  WARN 17724 --- [invoice-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-15T11:01:08.602+02:00  INFO 25904 --- [invoice-service] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.example.invoiceservice.web.InvoiceControllerTest]: InvoiceControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-12-15T11:01:08.843+02:00  INFO 25904 --- [invoice-service] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.example.invoiceservice.InvoiceServiceApplication for test class org.example.invoiceservice.web.InvoiceControllerTest
+2025-12-15T11:01:09.011+02:00  INFO 25904 --- [invoice-service] [main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+2025-12-15T11:01:09.554+02:00  INFO 25904 --- [invoice-service] [main] o.e.i.web.InvoiceControllerTest          : Starting InvoiceControllerTest using Java 17.0.10 with PID 25904 (started by pc in C:\Users\pc\Downloads\trading-app-main(2)\trading-app-main\invoice-service)
+2025-12-15T11:01:09.555+02:00  INFO 25904 --- [invoice-service] [main] o.e.i.web.InvoiceControllerTest          : No active profile set, falling back to 1 default profile: "default"
+2025-12-15T11:01:12.186+02:00  INFO 17724 --- [invoice-service] [main] o.e.i.InvoiceServiceApplicationTests     : Started InvoiceServiceApplicationTests in 14.985 seconds (process running for 21.778)
+2025-12-15T11:01:12.479+02:00  INFO 17724 --- [invoice-service] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.example.invoiceservice.InvoiceServiceIntegrationTest]: InvoiceServiceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-12-15T11:01:12.520+02:00  INFO 17724 --- [invoice-service] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.example.invoiceservice.InvoiceServiceApplication for test class org.example.invoiceservice.InvoiceServiceIntegrationTest
+2025-12-15T11:01:12.870+02:00  INFO 25904 --- [invoice-service] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-15T11:01:12.870+02:00  INFO 25904 --- [invoice-service] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-15T11:01:12.872+02:00  INFO 25904 --- [invoice-service] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-15T11:01:12.894+02:00  INFO 25904 --- [invoice-service] [main] o.e.i.web.InvoiceControllerTest          : Started InvoiceControllerTest in 3.883 seconds (process running for 23.229)
+2025-12-15T11:01:13.085+02:00  INFO 17724 --- [invoice-service] [main] o.e.i.service.InvoiceService             : Creating new invoice for customer 'New Customer'
+2025-12-15T11:01:13.262+02:00  INFO 17724 --- [invoice-service] [main] o.e.i.service.InvoiceService             : Fetching all invoices
+2025-12-15T11:01:13.306+02:00  INFO 17724 --- [invoice-service] [main] o.e.i.service.InvoiceService             : Deleting invoice with ID 7c67c8c2-63b5-4d44-b0da-2a343e8634b2
+2025-12-15T11:01:14.640+02:00  INFO 25904 --- [invoice-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-15T11:01:14.661+02:00  INFO 25904 --- [invoice-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-15T11:01:14.712+02:00  INFO 25904 --- [invoice-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-15T11:01:15.021+02:00  INFO 17724 --- [invoice-service] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.example.invoiceservice.web.InvoiceControllerTest]: InvoiceControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-12-15T11:01:15.100+02:00  INFO 17724 --- [invoice-service] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.example.invoiceservice.InvoiceServiceApplication for test class org.example.invoiceservice.web.InvoiceControllerTest
+2025-12-15T11:01:15.105+02:00  INFO 17724 --- [invoice-service] [main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+2025-12-15T11:01:15.147+02:00  INFO 17724 --- [invoice-service] [main] o.e.i.web.InvoiceControllerTest          : Starting InvoiceControllerTest using Java 17.0.10 with PID 17724 (started by pc in C:\Users\pc\Downloads\trading-app-main(2)\trading-app-main\invoice-service)
+2025-12-15T11:01:15.148+02:00  INFO 17724 --- [invoice-service] [main] o.e.i.web.InvoiceControllerTest          : No active profile set, falling back to 1 default profile: "default"
+2025-12-15T11:01:15.956+02:00  INFO 17724 --- [invoice-service] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-15T11:01:15.957+02:00  INFO 17724 --- [invoice-service] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-15T11:01:15.959+02:00  INFO 17724 --- [invoice-service] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-15T11:01:15.978+02:00  INFO 17724 --- [invoice-service] [main] o.e.i.web.InvoiceControllerTest          : Started InvoiceControllerTest in 0.873 seconds (process running for 25.57)
+2025-12-15T11:01:16.431+02:00  INFO 17724 --- [invoice-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-15T11:01:16.438+02:00  INFO 17724 --- [invoice-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-15T11:01:16.441+02:00  INFO 17724 --- [invoice-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
